@@ -1,121 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>keylix — Privacy Policy</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keylix — Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-           max-width: 800px; margin: 0 auto; padding: 24px 16px;
-           color: #16161E; line-height: 1.6; }
-    h1 { color: #5B4DFA; }
-    h2 { color: #16161E; margin-top: 32px; font-size: 18px; }
-    p, ul { color: #6B7280; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    .updated { color: #9CA3AF; font-size: 14px; }
-    .contact { background: #F3F1FF; padding: 16px; border-radius: 12px; margin-top: 32px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f7f7fb;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+    .hero {
+      background: linear-gradient(135deg, #5B4DFA, #7C6BFF);
+      color: white;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 2rem; font-weight: 900; margin-bottom: 8px; }
+    .hero p { opacity: 0.85; font-size: 0.95rem; max-width: 520px; margin: 0 auto; }
+    .hero .date { opacity: 0.7; font-size: 0.85rem; margin-top: 10px; }
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+    .section {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 20px rgba(91,77,250,0.07);
+    }
+    .section h2 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #5B4DFA;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section h2 span {
+      background: #f0eeff;
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 0.85rem;
+    }
+    .section p, .section ul { color: #555; font-size: 0.93rem; }
+    .section ul { padding-left: 20px; }
+    .section ul li { margin-bottom: 6px; }
+    .section ul li strong { color: #1a1a2e; }
+    .footer {
+      text-align: center;
+      color: #999;
+      font-size: 0.82rem;
+      margin-top: 32px;
+      padding: 20px;
+      background: white;
+      border-radius: 16px;
+    }
+    a { color: #5B4DFA; }
   </style>
 </head>
 <body>
-  <h1>HouseLink CM Privacy Policy</h1>
-  <p class="updated">Last updated: May 10, 2026</p>
 
-  <p>HouseLink CM operates the HouseLink CM mobile application, a property listing
-  and rental platform serving Cameroon. This policy explains what data we collect,
-  how it is used, and your rights over your data.</p>
+<div class="hero">
+  <h1>🔐 Keylix Privacy Policy</h1>
+  <p>This policy explains what data Keylix collects, how it is used, and your rights over your data.</p>
+  <div class="date">Last updated: May 17, 2026</div>
+</div>
 
-  <h2>1. Who We Are</h2>
-  <p>HouseLink CM is the data controller responsible for your personal information
-  collected through this app. Contact: support@houselinkcm.com</p>
+<div class="container">
 
-  <h2>2. Information We Collect</h2>
-  <ul>
-    <li><strong>Full name</strong> — collected during account registration</li>
-    <li><strong>Email address</strong> — used for authentication and account communication</li>
-    <li><strong>Phone number</strong> — provided by owners in listings to facilitate renter contact</li>
-    <li><strong>Property listings</strong> — title, description, price, location, property type, availability</li>
-    <li><strong>Photos and videos</strong> — uploaded by owners to illustrate property listings</li>
-    <li><strong>Saved/favourite listings</strong> — listings you mark as favourites</li>
-    <li><strong>Reports</strong> — content reports you submit about listings or users</li>
-    <li><strong>Chat messages</strong> — messages exchanged between renters and owners</li>
-    <li><strong>Subscription information</strong> — plan, activation date, expiry date (no card details stored)</li>
-    <li><strong>App usage data</strong> — listing views and session activity for app improvement</li>
-  </ul>
-
-  <h2>3. How We Use Your Information</h2>
-  <ul>
-    <li>Create and manage your account</li>
-    <li>Display property listings to renters</li>
-    <li>Allow renters and owners to communicate</li>
-    <li>Send account-related notifications</li>
-    <li>Detect and prevent fraud and abuse</li>
-    <li>Verify listings and enforce community standards</li>
-    <li>Improve the app through anonymised usage analysis</li>
-    <li>Comply with legal obligations in Cameroon</li>
-  </ul>
-  <p>We do not sell your personal data. We do not use your data for advertising profiling.</p>
-
-  <h2>4. How We Share Your Information</h2>
-  <ul>
-    <li><strong>With other users</strong> — owner phone numbers in listings are visible to renters.
-    Chat messages are visible to conversation participants only.</li>
-    <li><strong>With Supabase</strong> — our backend provider (Supabase Inc.) stores all app data
-    under a data processing agreement. See supabase.com/privacy.</li>
-    <li><strong>With administrators</strong> — our moderation team can view listings and reports
-    to enforce community guidelines.</li>
-    <li><strong>Legal requirements</strong> — we may disclose data when required by Cameroonian law.</li>
-  </ul>
-
-  <h2>5. Backend & Data Storage (Supabase)</h2>
-  <p>HouseLink CM uses Supabase (supabase.com) as its backend. All data including profiles,
-  listings, photos, videos, messages, favourites, reports, and subscriptions are stored in
-  Supabase's cloud infrastructure with encryption at rest and in transit (TLS).</p>
-
-  <h2>6. Photos and Videos</h2>
-  <p>Photos and videos uploaded with listings are publicly accessible via URL to anyone viewing
-  your listing. When you delete a listing, associated media is permanently deleted within 30 days.
-  Do not include personal documents or sensitive information in listing media.</p>
-
-  <h2>7. Data Security</h2>
-  <ul>
-    <li>All data is encrypted in transit using TLS/HTTPS</li>
-    <li>Passwords are never stored — authentication uses secure hashing via Supabase Auth</li>
-    <li>Row Level Security (RLS) ensures users only access data they are authorised to see</li>
-    <li>Admin access is restricted to verified admin accounts</li>
-  </ul>
-
-  <h2>8. Data Retention</h2>
-  <ul>
-    <li>Active listings — visible for 45 days after last refresh, then hidden</li>
-    <li>Deleted listings — removed within 30 days of deletion</li>
-    <li>Account data — retained while your account is active</li>
-    <li>Chat messages — retained while both parties have active accounts</li>
-    <li>Reports — retained for 12 months for moderation purposes</li>
-    <li>Subscription records — retained for 24 months</li>
-  </ul>
-
-  <h2>9. Your Rights & Data Deletion</h2>
-  <p>You have the right to access, correct, delete, and export your personal data.</p>
-  <p><strong>To delete your account:</strong></p>
-  <ul>
-    <li>In the app: Profile → Settings → Delete Account</li>
-    <li>Or email: support@houselinkcm.com with subject "Account Deletion Request"</li>
-  </ul>
-  <p>We process deletion requests within 30 days.</p>
-
-  <h2>10. Children's Privacy</h2>
-  <p>HouseLink CM is not directed at children under 16. We do not knowingly collect data
-  from children. Contact support@houselinkcm.com if you believe a child has provided data.</p>
-
-  <h2>11. Changes to This Policy</h2>
-  <p>We may update this policy periodically. Significant changes will be communicated
-  through the app. Continued use after changes constitutes acceptance.</p>
-
-  <div class="contact">
-    <h2 style="margin-top:0">12. Contact Us</h2>
-    <p>Email: <a href="mailto:support@houselinkcm.com">support@houselinkcm.com</a><br>
-    We respond to all privacy enquiries within 5 business days.</p>
+  <div class="section">
+    <h2><span>1</span> Who We Are</h2>
+    <p><strong>Keylix</strong> operates the Keylix mobile application, a property listing and rental platform serving Cameroon. We are the data controller responsible for your personal information collected through this app.</p>
+    <br/>
+    <p>Contact: <a href="mailto:support@keylix.cm">support@keylix.cm</a></p>
   </div>
+
+  <div class="section">
+    <h2><span>2</span> Information We Collect</h2>
+    <p>We collect the following personal information when you use Keylix:</p>
+    <br/>
+    <ul>
+      <li><strong>Full name</strong> — collected during account registration</li>
+      <li><strong>Email address</strong> — used for authentication and account communication</li>
+      <li><strong>Phone number</strong> — provided by owners in listings to facilitate renter contact</li>
+      <li><strong>Property listings</strong> — title, description, price, location, property type, and availability</li>
+      <li><strong>Photos and videos</strong> — uploaded by owners to illustrate property listings</li>
+      <li><strong>Saved/favourite listings</strong> — listings you mark as favourites</li>
+      <li><strong>Reports</strong> — content reports you submit about listings or users</li>
+      <li><strong>Chat messages</strong> — messages exchanged between renters and owners</li>
+      <li><strong>Subscription information</strong> — plan, activation date, expiry date (no card details stored)</li>
+      <li><strong>App usage data</strong> — listing views and session activity for app improvement</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span>3</span> How We Use Your Information</h2>
+    <ul>
+      <li>Create and manage your account</li>
+      <li>Display property listings to renters</li>
+      <li>Allow renters and owners to communicate</li>
+      <li>Send account-related notifications</li>
+      <li>Detect and prevent fraud and abuse</li>
+      <li>Verify listings and enforce community standards</li>
+      <li>Improve the app through anonymised usage analysis</li>
+      <li>Comply with legal obligations in Cameroon</li>
+    </ul>
+    <br/>
+    <p>We do <strong>not</strong> sell your personal data. We do <strong>not</strong> use your data for advertising profiling.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>4</span> How We Share Your Information</h2>
+    <ul>
+      <li><strong>With other users</strong> — owner phone numbers in listings are visible to renters who view those listings. Chat messages are visible to conversation participants only.</li>
+      <li><strong>With Supabase</strong> — our backend provider (Supabase Inc.) stores all app data under a data processing agreement. See <a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a>.</li>
+      <li><strong>With administrators</strong> — our moderation team can view listings and reports to enforce community guidelines.</li>
+      <li><strong>Legal requirements</strong> — we may disclose data when required by Cameroonian law.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span>5</span> Backend & Data Storage (Supabase)</h2>
+    <p>Keylix uses <a href="https://supabase.com" target="_blank">Supabase</a> as its backend infrastructure. All data including user profiles, listings, photos, videos, messages, favourites, reports, and subscriptions are stored in Supabase's cloud database and object storage with encryption at rest and in transit (TLS).</p>
+    <br/>
+    <p>For more on Supabase's data handling, see: <a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></p>
+  </div>
+
+  <div class="section">
+    <h2><span>6</span> Photos and Videos</h2>
+    <p>Photos and videos uploaded with listings are publicly accessible via URL to anyone viewing your listing.</p>
+    <br/>
+    <p>Do not include personal documents, ID cards, or sensitive financial information in listing media.</p>
+    <br/>
+    <p>When you delete a listing, all associated photos and videos are permanently deleted from our storage within 30 days.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>7</span> Data Security</h2>
+    <ul>
+      <li>All data is encrypted in transit using TLS/HTTPS</li>
+      <li>Passwords are never stored — authentication uses secure hashing via Supabase Auth</li>
+      <li>Row Level Security (RLS) ensures users only access data they are authorised to see</li>
+      <li>Admin access is restricted to verified admin accounts</li>
+      <li>Storage buckets are protected by access policies</li>
+    </ul>
+    <br/>
+    <p>If you discover a security vulnerability, contact us immediately at <a href="mailto:support@keylix.cm">support@keylix.cm</a>.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>8</span> Data Retention</h2>
+    <ul>
+      <li><strong>Active listings</strong> — visible for 45 days after last refresh, then hidden</li>
+      <li><strong>Deleted listings</strong> — removed within 30 days of deletion</li>
+      <li><strong>Account data</strong> — retained while your account is active</li>
+      <li><strong>Chat messages</strong> — retained while both parties have active accounts</li>
+      <li><strong>Reports</strong> — retained for 12 months for moderation purposes</li>
+      <li><strong>Subscription records</strong> — retained for 24 months</li>
+    </ul>
+    <br/>
+    <p>After account deletion, your personal data is removed within 30 days except where retention is required by law.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>9</span> Your Rights & Data Deletion</h2>
+    <p>You have the following rights over your personal data:</p>
+    <br/>
+    <ul>
+      <li><strong>Access</strong> — request a copy of the data we hold about you</li>
+      <li><strong>Correction</strong> — request correction of inaccurate data</li>
+      <li><strong>Deletion</strong> — request deletion of your account and all associated data</li>
+      <li><strong>Portability</strong> — request your data in a machine-readable format</li>
+    </ul>
+    <br/>
+    <p><strong>To delete your account and all associated data:</strong></p>
+    <ul>
+      <li>Open the app → Profile → Settings → Delete Account</li>
+      <li>Or email us at <a href="mailto:support@keylix.cm">support@keylix.cm</a> with subject "Account Deletion Request"</li>
+    </ul>
+    <br/>
+    <p>We process deletion requests within 30 days.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>10</span> Children's Privacy</h2>
+    <p>Keylix is not directed at children under the age of 16. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us at <a href="mailto:support@keylix.cm">support@keylix.cm</a> and we will delete it promptly.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>11</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we make significant changes, we will notify you through the app and update the "Last updated" date at the top of this page.</p>
+    <br/>
+    <p>Continued use of the app after changes are posted constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>12</span> Contact Us</h2>
+    <p>If you have questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+    <br/>
+    <p>📧 <a href="mailto:support@keylix.cm">support@keylix.cm</a></p>
+    <br/>
+    <p>We aim to respond to all privacy-related enquiries within 5 business days.</p>
+  </div>
+
+  <div class="footer">
+    This privacy policy is effective as of May 17, 2026. By using Keylix you agree to the collection and use of information in accordance with this policy.
+  </div>
+
+</div>
 </body>
 </html>
